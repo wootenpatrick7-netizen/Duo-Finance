@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#58cc02"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css"><title>FinWise 2.0</title>
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-mark">F</span> FinWise</div>
+<div class="stats"><span>🔥 <b id="streak">0</b></span><span>⚡ <b id="xp">0</b></span></div></header>
+<main>
+<section id="home" class="screen active">
+  <div class="welcome card"><div><div class="eyebrow">FINANCE FOR HIGH SCHOOLERS</div><h1>Get smarter about money.</h1>
+  <p>Short daily lessons that start at zero and build toward real-world financial decisions.</p>
+  <button class="primary" id="dailyBtn">Start today's lesson →</button></div><div class="hero-icon">💰</div></div>
+  <div id="dailyStatus"></div>
+  <div class="section-head"><h2>Your path</h2><span id="pathProgress"></span></div>
+  <div id="path"></div>
+</section>
+<section id="lesson" class="screen">
+  <div class="lesson-top"><button class="icon-btn" id="backBtn">←</button><div class="bar"><i id="barFill"></i></div><span id="qnum"></span></div>
+  <div id="lessonArea"></div>
+</section>
+<section id="learn" class="screen"><div class="page-title"><h1>Course</h1><p>Complete lessons in order. Review is unlimited.</p></div><div id="courseList"></div></section>
+<section id="review" class="screen"><div class="page-title"><h1>Review</h1><p>Practice any completed section without using today's lesson.</p></div><div id="reviewList"></div></section>
+<section id="profile" class="screen"><div class="profile card"><div class="avatar">🧠</div><h1>Your progress</h1>
+<div class="bigstats"><div><b id="pStreak">0</b><span>streak</span></div><div><b id="pXp">0</b><span>XP</span></div><div><b id="pLessons">0</b><span>lessons</span></div></div></div>
+<div class="card note"><b>How the daily system works</b><p>You can advance through <strong>one new lesson per day</strong>. After finishing it, the course locks until tomorrow. Review practice remains available so you can keep studying without breaking the daily pacing.</p></div></section>
+</main>
+<nav class="nav"><button data-screen="home" class="active">🏠<small>Home</small></button><button data-screen="learn">📚<small>Course</small></button><button data-screen="review">🔁<small>Review</small></button><button data-screen="profile">👤<small>Profile</small></button></nav>
+<script src="app.js"></script><script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body></html>
